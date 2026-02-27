@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intrested in psychology</title>
+  </head>
+  <style>
+    body {
+      background-color: orange;
+      background-image: url(https://i.pinimg.com/236x/2b/ed/fa/2bedfaf6a66b754347609f611f83f561.jpg);
+      background-size: cover;
+    }
+    h1 {
+      text-align: center;
+    }
+    h2 {
+      text-align: center;
+    }
+    img {
+      max-width: 200px;
+    }
+    .container {
+      max-width: 950px;
+      margin: 0 auto;
+      background-color: antiquewhite;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    button {
+      display: block;
+      margin: 0 auto;
+      color: orange;
+      background-color: white;
+      padding: 5px;
+      border-radius: 10px;
+      font-size: 20px;
+      transition: 2ms ease-in-out;
+    }
+    button:hover {
+      color: white;
+      background-color: orange;
+      cursor: pointer;
+    }
+    .theme-button {
+      color: black;
+      background-color: white;
+      padding: 5px;
+      margin-bottom: 5px;
+    }
+    .theme-button:hover {
+      color: white;
+      background-color: black;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      margin: 15px;
+      font-size: 20px;
+    }
+    .picture {
+      width: 360px;
+      border-radius: 10px;
+      transition: all 150ms ease-in-out;
+    }
+    .picture:hover {
+      filter: contrast(80%);
+      transform: scale(1.2);
+    }
+    .grid {
+      margin: 15px 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 400px;
+      grid-gap: 20px;
+    }
+    .grid img {
+      width: 100%;
+      border-radius: 10px;
+      transition: all 150ms ease-in-out;
+    }
+    .grid img:hover {
+      transform: scale(1.1);
+    }
+    .dark {
+      background-color: black;
+    }
+    .dark .container {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .dark footer {
+      color: orange;
+    }
+  </style>
+  <body>
+    <button class="theme-button">changeTheme</button>
+    <div class="container">
+      <h1>Psychology</h1>
+      <h2>My favorite hobby</h2>
+
+      <img
+        src="https://i.pinimg.com/236x/82/4d/a7/824da7993bb73f131f8e8d120230d1f9.jpg"
+        alt=""
+        class="picture"
+      />
+      <div class="grid">
+        <img
+          src="https://i.pinimg.com/236x/33/9a/d8/339ad831a584125637f7ca34b305b383.jpg"
+          alt=""
+        />
+        <img
+          src="https://i.pinimg.com/236x/fe/88/c7/fe88c7f196f3263f83117255a485727e.jpg"
+          alt=""
+        />
+
+        <img
+          src="https://i.pinimg.com/236x/2b/ed/fa/2bedfaf6a66b754347609f611f83f561.jpg"
+          alt=""
+        />
+      </div>
+      <p>
+        Psychology is the scientific study of the mind and behavior. It seeks to
+        understand how individuals think, feel, and act both individually and
+        within groups. This field encompasses a wide range of topics, from the
+        biological bases of behavior to social influences and mental health. By
+        exploring these areas, psychology provides valuable insights into human
+        nature and offers practical applications for improving everyday life.
+      </p>
+      <a href="https://www.goodreads.com/shelf/show/psychology">
+        <button>psychology books</button>
+      </a>
+    </div>
+    <footer>
+      coded by<a href="https://www.linkedin.com/in/mihret-endale-4b7bb4334/"
+        >Mihret endale</a
+      >
+    </footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+        body.classList.toggle("dark");
+      }
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
